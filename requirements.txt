@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+pyautogui
+pyjokes
+wolframalpha
+pyttsx3
+pywhatkit
+SpeechRecognition
+wikipedia

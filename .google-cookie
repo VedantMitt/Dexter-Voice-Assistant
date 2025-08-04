@@ -1,0 +1,5 @@
+#LWP-Cookies-2.0
+Set-Cookie3: 1P_JAR="2021-07-08-19"; path="/"; domain=".google.com"; path_spec; domain_dot; secure; expires="2021-08-07 19:55:07Z"; version=0
+Set-Cookie3: NID="218=PdQQvIT_9CfObtEE3J-GRA1nka2b-YfMUXBbT6dr2qiyC1N0iUk0uVh9SVyG1dEXJCsrWUNFDeDITJNzd7xJcgSdxvTP9br5bYKPund2F5JfVgk5iIw9rLFAdF0d5yLJF82WK2NQUpllwr7X_NhuOprsXuYUpW9-N5VEe5UlS6E"; path="/"; domain=".google.com"; path_spec; domain_dot; expires="2022-01-07 19:55:07Z"; HttpOnly=None; version=0
+Set-Cookie3: CGIC=""; path="/complete/search"; domain=".google.com"; path_spec; domain_dot; expires="2022-01-04 19:55:07Z"; HttpOnly=None; version=0
+Set-Cookie3: CGIC=""; path="/search"; domain=".google.com"; path_spec; domain_dot; expires="2022-01-04 19:55:07Z"; HttpOnly=None; version=0
